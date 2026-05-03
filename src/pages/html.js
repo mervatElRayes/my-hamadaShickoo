@@ -1,14 +1,13 @@
 import React from 'react';
 import Header from '../components/header';
 import Footer from '../components/footer';
+import MainContent from "../components/MainContent";
 
 const Html = () => {
   return (
     <div>
       <Header />
-          <main>
-              HTML PAGE Movy
-          </main>
+        <MainContent  pageName="HTML PAGE"  designer="Ahmed Deyaa" />
     <Footer />
     </div>
   );

@@ -1,16 +1,15 @@
-import React from 'react';
-import Header from '../components/header';
-import Footer from '../components/footer';
+import React from "react";
+import Header from "../components/header";
+import Footer from "../components/footer";
+import MainContent from "../components/MainContent";
 const Home = () => {
   return (
     <div>
-          <Header />  
-          <main>
-            Home Pageeee
-          </main>
-    <Footer />
+      <Header />
+      <MainContent   pageName="HOME PAGE"  designer="Deyaa" />
+      <Footer />
     </div>
   );
-}
+};
 
 export default Home;
